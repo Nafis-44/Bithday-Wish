@@ -11,47 +11,55 @@ import {
   LockKeyhole,
 } from "lucide-react";
 
-const letter = `To Someone Who Means More Than Words Can Say ❤️
+const letter = `To The One Who Has Become My Happiest Feeling ❤️
 
 My Love,
 
-I don't know if I will ever find the perfect words to explain what you mean to me. Maybe some feelings are simply too deep to fit into sentences. But today, I want to try.
+If I could put everything I feel for you into words, I would still probably fall short. Some emotions are simply too beautiful and too deep to be explained. But today, on your special day, I want to give my feelings a voice.
 
-You know, I never planned to feel this way about you. Somewhere along the way, your little things became important to me. Your smile, your presence, your words, even the smallest moments involving you started meaning more than you could ever imagine.
+I never imagined that someone could become this important to me. Somewhere between our conversations, your smile, your little habits, and all those ordinary moments, you slowly became someone my heart started looking for in everything.
 
-I know your heart has its own story. There are memories, feelings, and someone who once meant a lot to you. I understand that some emotions don't disappear just because time passes. And I would never want you to feel that you have to forget someone or your past just to make room for me.
+There were times when I wasn't sure what place I had in your heart. I had so many feelings, so many things I wanted to say, and so many little hopes that I kept quietly inside me. I waited, I wondered, and sometimes I found myself wishing that one day you would feel the same way I did.
 
-But there is something I wish you knew.
+And then came a moment that meant more to me than you might ever realize.
 
-I like you. Not because I expect something in return, but simply because my heart found something beautiful in you.
+When you assured me that you love me too, something inside me felt peaceful. It wasn't just happiness. It was the feeling of finally knowing that the person who had become so special to my heart feels something special for me too.
 
-Sometimes, I wonder if you will ever understand how much happiness a little conversation with you can bring me. How a simple message from you can make an ordinary day feel special. And how, without even trying, you have become someone I genuinely care about.
+I don't think you will ever fully understand how much that means to me.
 
-I won't pretend that I never feel a little sad. Sometimes, I do. Not because I blame you, but because feelings are not always easy to carry when you don't know where you stand in someone's heart.
+You have no idea how beautiful it feels to know that my feelings are not just mine anymore. That somewhere in this big world, there is someone whose heart has a place for me too.
 
-Still, I don't want my feelings to become a burden on you. I don't want you to feel pressured, confused, or responsible for my emotions.
+I don't expect our journey to be perfect. We will have beautiful days, difficult days, silly arguments, endless conversations, and moments when we might not understand each other immediately. But I hope we always choose to communicate, understand, forgive, and hold on to the love that brought us together.
 
-I just want to be someone whose presence brings you peace. Someone you can talk to without hesitation, someone who listens, understands, respects your feelings, and wishes nothing but beautiful things for you.
+I want to celebrate your happiest moments, listen to you on your hardest days, support your dreams, respect your opinions, and appreciate even the smallest things about you.
 
-I don't know what tomorrow holds for us. I don't know whether our story will become something beautiful or remain a collection of unspoken feelings.
+I want to know the little things that make you happy. I want to hear about your dreams, your fears, your random thoughts, and all the stories you might never tell anyone else.
 
-But one thing I know for sure:
+And most importantly, I want you to feel safe being yourself around me. You never have to pretend, hide your emotions, or be someone you are not.
 
-You are someone I am genuinely happy to have met.
+I cannot promise that I will always have the perfect words or that I will never make mistakes. But I can promise to keep learning how to love you better, to respect your feelings, to be honest with you, and to never take your presence for granted.
 
-If life ever gives us a chance to create something beautiful together, I would love to make every moment worth remembering. And if things turn out differently, I will still be grateful that my heart got to feel something this sincere.
+I don't know exactly what the future has written for us. But I know what I wish for.
 
-On your birthday, I don't wish to become the reason behind every smile on your face. I just hope life gives you countless reasons to smile, even on the days when I am not around.
+I wish for more birthdays together, more memories to look back on, more reasons to smile, more late-night conversations, and countless little moments that slowly become our favourite memories.
 
-May your dreams come true. May your heart find peace. May you always be surrounded by kindness, happiness, and people who truly value you.
+And if I ever get to look back on this chapter of my life years from now, I hope I will find countless beautiful memories with you in them.
 
-And if you ever wonder whether someone silently wishes the best for you, remember that somewhere, there is a heart that genuinely does.
+On your birthday, I wish you a life full of happiness, peace, success, and everything your beautiful heart dreams of. May you never lose that smile that makes my ordinary days feel extraordinary.
 
-Happy Birthday, My Love.
+Thank you for coming into my life. Thank you for making my feelings feel understood. And thank you for giving me a reason to believe that sometimes, the things our hearts quietly wish for really do find their way to us.
 
-With feelings I could never fully put into words,
+If there is one thing I want you to remember, it is this:
 
-Someone who simply wishes to see you happy. ❤️`;
+You are not just someone I love. You are someone I want to keep choosing, appreciating, understanding, and making beautiful memories with.
+
+Happy Birthday, My Love. ❤️
+
+May this be the beginning of countless beautiful chapters for us.
+
+With all the love my heart can hold,
+
+Yours, with a heart full of happiness. ❤️`;
 
 export default function LoveLetter() {
   const [isOpen, setIsOpen] = useState(false);
@@ -245,7 +253,7 @@ export default function LoveLetter() {
         {/* Footer */}
         <motion.div
           initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
           className="mt-16 text-center"
